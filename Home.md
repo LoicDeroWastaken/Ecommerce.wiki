@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Loïc Dero | LoicDeroWastaken | [Lien US] | [Lien US] 
-Dylan Feron | Ditch4 | [Lien US] | [Lien US] 
+Dylan Feron | Ditch04 | [Lien US] | [Lien US] 
 Clément Berlanger | ?? | [Lien US] | [Lien US] 
 Thibault Delime | ?? | [Lien US] | [Lien US] 
 
