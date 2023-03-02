@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [E-commerce]
+# Dev Web - Groupe [08] - Projet [E-commerce]
 
 ## Membres du groupe
 
