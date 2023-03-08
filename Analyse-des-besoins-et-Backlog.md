@@ -26,27 +26,48 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 Le client utilise actuellement [Vinted](https://www.vinted.be/) et souhaiterait revendre ses chaussures sur son propre site. 
 
-2. Description du besoin 
+2. Description du besoin
 
-Le client a besoin d'un site qui lui permet de vendre des Sneakers qu'il possède déjà chez lui. Pour l'instant il utilise Vinted. Mais il aimerait avoir son propre site afin d'avoir une meilleur marge sur ses ventes. 
-
-_[claire et complète + comment il se débrouille actuellement]_
+Le client a besoin d'un site qui lui permet de vendre des Sneakers qu'il possède déjà chez lui. Pour l'instant il utilise Vinted. Mais il aimerait avoir son propre site afin d'avoir une meilleure marge sur ses ventes.
 
 3. Solution imaginée avec le client 
+
+Créer un site avec une possibilité pour lui de mettre en ligne les différentes paires qu'il possède pour les vendres. 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
 4. Objectif / valeur ajoutée du projet pour le client 
 
+- Avoir son propre site
+- Gérer les communications
+- Ne pas avoir de commissions
+- Avoir un contrôle sur le contenu, le design,
+- Accès à des données de ventes
+- 
+
 5. Contraintes 
+
+Etant donné que le client est le père de Clément et qu'il n'a pas encore exercé dans ce domaine, il n'y a pas vraiment de contrainte de temps. Il souhaite simplement un site qui fonctionne avec les différentes fonctionnalités qu'il a besoin.
+
+Comme le client est lui même développeur, il souhaite que les technologies utilisées soient car ce sont ces languages qu'il utilise le plus :
+    - Frondend : Angular 
+    - Backend : Node JS
+    - DB : SQL
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
 6. Alternatives existantes
+
+L'exemple qui représente le mieux est sûrement Vinted. Les avantages sont répertoriées dans le point 4.
  
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
 7. Objectifs long terme de ce projet 
+
+- Créer une communauté
+- Permettre à des clients de vendre sur ce site également
+
+Le suivi et la maintenance pourront être assuré par Clément et le client dans le futur, si celui-ci souhaite toujours avoir ce site.
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
@@ -55,11 +76,13 @@ _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
 
 1. Présentation des principes de conception UI/UX 
 
+
+
 [Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
 
 2. Design
  
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2023/wiki/Backlog)
+# [Backlog](https://github.com/LoicDeroWastaken/Ecommerce/wiki/Backlog)
 
