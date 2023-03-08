@@ -12,7 +12,7 @@ Thibault Delime | DelimeThibault | [Lien US] | [Lien US]
 
 ## Description du projet
 
-Le client est le père de Clément. Il a besoin d'un site pour vendre des Sneakers. Le publique cible est toute personne voulant acheter ces Sneakers
+Le client est le père de Clément, Olivier Berlanger. Il a besoin d'un site pour vendre des différentes paires de Sneakers. Le publique cible est toute personne voulant acheter des Sneakers.
 
 ## Technologies choisies
 
