@@ -1,7 +1,9 @@
 # Liste des utilisateurs
 
 _[La descriptions des différents types d'utilisateurs de l'application, par exemple :]_
-* Administrateur : Les 4 étudiants du groupe auront l'accès en tant qu'admin. Etant donné que le client est développeur, il aura également accès au compte administrateur.
+* Administrateur : Les 4 étudiants du groupe auront l'accès en tant qu'admin. Etant donné que le client est développeur, il aura également accès au compte administrateur mais ne l'utilisera seulement lorsqu'il aura besoin d'accéder au management du site.
+
+* Vendeur : Personne pouvant mettre en vente des produits.
 
 * Client connecté : Les clients pourront passer des commandes mais pour l'instant, ne pourront pas vendre leurs produits sur le site.
 
