@@ -5,9 +5,9 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 Loïc Dero | LoicDeroWastaken | [Lien US](https://trello.com/c/jTHhjLAm) | [Lien US] 
-Dylan Feron | Ditch04 | [Lien US](https://trello.com/c/Em1rCffo) | [Lien US] 
+Dylan Feron | Ditch04 | [Lien US] | [Lien US] 
 Clément Berlanger | clemausor | [Lien US] | [Lien US] 
-Thibault Delime | DelimeThibault | [Lien US] | [Lien US] 
+Thibault Delime | DelimeThibault | [Lien US](https://trello.com/c/Em1rCffo) | [Lien US] 
 
 
 ## Description du projet
