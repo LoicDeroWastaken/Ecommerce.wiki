@@ -17,7 +17,7 @@ _ATTENTION : si vous désirez décrire, voire même encoder les user story aille
 
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
-1. En tant que vendeur, je souhaite ajouter un article afin que les clients puissent voir et potentiellement acheter ce produit [Lien](https://trello.com/c/Em1rCffo) [Thibault Delime]
+1. En tant que vendeur, je souhaite ajouter un article à la vente afin que les clients puissent voir et potentiellement acheter ce produit. [Lien](https://trello.com/c/Em1rCffo) [Thibault Delime]
 2. En tant que Client, je souhaite Ajouter un article dans mon panier afin de Passer commande [Lien](https://trello.com/c/jTHhjLAm) [Loïc Dero]
 3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 4. ... 
