@@ -16,9 +16,9 @@ Le client est le père de Clément. Il a besoin d'un site pour vendre des Sneake
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Node JS
+* Frontend : Angular / Angular Material
+* DB : SQL
 
 ## Site du projet
 
