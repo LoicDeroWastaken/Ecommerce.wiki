@@ -12,6 +12,7 @@ Thibault Delime | DelimeThibault | [Lien US] | [Lien US]
 
 ## Description du projet
 
+Le client est le père de Clément. Il a besoin d'un site pour vendre des Sneakers. Le publique cible est toute personne voulant acheter ces Sneakers
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
 
 ## Technologies choisies
