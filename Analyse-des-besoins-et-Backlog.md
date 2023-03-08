@@ -2,29 +2,31 @@
 
 1. Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Le client est le père de Clément Berlanger. Il s'appelle Olivier Berlanger et aimerait se lancer dans la vente de Sneakers en ligne. Ce n'est pas son métier mais il aimerait faire cette activité dans son temps libre.
 
 # Contacts avec le client
 
 1. Organisation des interactions avec le client
+
+Une réunion est prévue une fois par mois par appel. Entre temps, nous avons d'autres interactions avec le client. Ces interactions passent par Clément.
 
 2. Compte-rendu de tous les contacts avec le client
  
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
 
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
-
+| Date         | Eléments discutés                                    | Feedback du client |
+|--------------|------------------------------------------------------|--------------------|
+| 25/02/23     | Besoins et architecture du site            |         /          |
+| 04/03/23     | Discussion des différentes fonctionnalitées proposée                                    |                    |
+|              |                                            |                    |
+|              |                                            |                    |
 
 # Description du Projet
 
 1. Contexte
 
-2. Description  du besoin 
+2. Description du besoin 
 
 _[claire et complète + comment il se débrouille actuellement]_
 
