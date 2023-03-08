@@ -15,7 +15,7 @@ _ATTENTION : si vous désirez décrire, voire même encoder les user story aille
 _[Pour les US persos : Indiquer le nom de l'étudiant responsable]_
 
 1. [En tant que [Administrateur], je souhaite [Créer un article] afin que [Les clients puissent voir et potentiellement acheter ce produit]](https://github.com/LoicDeroWastaken/Ecommerce/wiki/US-personelles) [Thibault Delime]
-2. [En tant que [Client], je souhaite [Ajouter un article dans mon panier] afin de [Passer commande]](https://trello.com/c/jTHhjLAm) [Loic Dero]
+2. En tant que Client, je souhaite Ajouter un article dans mon panier afin de Passer commande [lien](https://trello.com/c/jTHhjLAm) [Loic Dero]
 3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 4. ... 
 
