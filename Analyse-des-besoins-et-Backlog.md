@@ -19,8 +19,6 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 |--------------|------------------------------------------------------|--------------------|
 | 25/02/23     | Besoins et architecture du site                      |         /          |
 | 04/03/23     | Discussion des différentes fonctionnalitées proposée |                    |
-|              |                                                      |                    |
-|              |                                                      |                    |
 
 # Description du Projet
 
@@ -30,7 +28,8 @@ Le client utilise actuellement [Vinted](https://www.vinted.be/) et souhaiterait 
 
 2. Description du besoin 
 
-Le client a besoin d'un site qui lui permet de vendre ses différents Sneakers qu'il possède déjà chez lui. Pour l'instant 
+Le client a besoin d'un site qui lui permet de vendre des Sneakers qu'il possède déjà chez lui. Pour l'instant il utilise Vinted. Mais il aimerait avoir son propre site afin d'avoir une meilleur marge sur ses ventes. 
+
 _[claire et complète + comment il se débrouille actuellement]_
 
 3. Solution imaginée avec le client 
