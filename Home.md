@@ -27,8 +27,8 @@ Le client est le père de Clément. Il a besoin d'un site pour vendre des Sneake
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://trello.com/b/uKAtNBII/projet-dev-iii-mod%C3%A8le-kanban)
+* [Gestionnaire de temps](https://app.clockify.me/projects/640501b4b3fc173d9baa37c7/edit)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
