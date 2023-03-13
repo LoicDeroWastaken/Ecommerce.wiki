@@ -18,7 +18,7 @@ Le client est le père de Clément, Olivier Berlanger. Il a besoin d'un site pou
 
 * Backend : Node JS
 * Frontend : Angular / Angular Material
-* DB : SQL
+* DB : MySQL
 
 ## Site du projet
 
