@@ -16,7 +16,7 @@ Le client est le père de Clément, Olivier Berlanger. Il a besoin d'un site pou
 
 ## Technologies choisies
 
-* Backend : Node JS
+* Backend : Node JS / Express
 * Frontend : Angular / Angular Material
 * DB : MySQL
 
