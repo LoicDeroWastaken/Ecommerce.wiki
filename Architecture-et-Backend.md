@@ -13,9 +13,14 @@ Nous utilisons Node JS et Express pour le backend
 Étant donné que le client utilise cette technologie et qu'il souhaite faire la maintenance du site lui même, nous devons utilisé cell-ci.
 De plus, il est très performant pour gérer les entrées/sorties de manière asynchrone. Il permet également d'avoir la possibilité qu'il y ai beaucoup de trafic sur le site.
 
-2. Organisation du code
+2. Spécificités de la technologie par rapport à Python et Ruby
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+Avantages de Node JS et Express :
+- Conçu pour gérer des applications web légères et hautement évolutives contrairement à python.
+- Utilise une approche orientée événements pour une gestion efficace des demandes entrantes et sortantes alors que Python et Ruby sont orienté objet.
+
+Désavantages :
+- Gestion des erreurs asynchrones peut-être difficile hors avec Python et Ruby, il y a une gestion des erreurs solide.
 
 3. Diagramme de classes UML
 
