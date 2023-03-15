@@ -22,11 +22,6 @@ Avantages de Node JS et Express :
 Désavantages :
 - Gestion des erreurs asynchrones peut-être difficile hors avec Python et Ruby, il y a une gestion des erreurs solide.
 
-3. Diagramme de classes UML
-
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
-
 4. Fonctionnement
 
 [Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
