@@ -13,14 +13,6 @@ Nous utilisons Node JS et Express pour le backend
 Étant donné que le client utilise cette technologie et qu'il souhaite faire la maintenance du site lui même, nous devons utilisé cell-ci.
 De plus, il est très performant pour gérer les entrées/sorties de manière asynchrone. Il permet également d'avoir la possibilité qu'il y ai beaucoup de trafic sur le site.
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres. Le choix effectué ne doit pas être trivial.  
-
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
-
 2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
