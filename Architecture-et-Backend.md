@@ -6,16 +6,12 @@ Les utilisateurs interragissent avec le site d'E-commerce via leurs appareils. L
 
 # Backend
 
-**[Technologie choisie]**
-
-Node JS, Express
+Nous utilisons Node JS et Express pour le backend
 
 1. Justification du choix
 
-
-
-
-
+Étant donné que le client utilise cette technologie et qu'il souhaite faire la maintenance du site lui même, nous devons utilisé cell-ci.
+De plus, il est très performant pour gérer les entrées/sorties de manière asynchrone. Il permet également d'avoir la possibilité qu'il y ai beaucoup de trafic sur le site.
 
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres. Le choix effectué ne doit pas être trivial.  
 
