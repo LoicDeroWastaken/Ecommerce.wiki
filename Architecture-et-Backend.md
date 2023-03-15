@@ -28,9 +28,12 @@ Désavantages :
 
 # Base de données 
 
-[Technologie choisie]
-
 1. Justification du choix 
+
+Nous utilisons MySQL qui est un SGBD relationnelle. Il est conçu pour être évolutif et permet de gérer une grandes quantités de données.
+Il possède des fonctionnalités de sécurité avancées pour protéger les données, y compris l'authantification, l'autorisation et le chiffrement.
+Il prend en charge beaucoup de types de données telle que les chaînes de caractères, les nombres, les dates, les heures et les images.
+De plus il est gratuit et open source.
 
 2. Diagrammes
 
