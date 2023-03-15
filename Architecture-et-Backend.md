@@ -1,6 +1,6 @@
 # Architecture 
 
-_[Schéma représentant l'architecture de l'application Web]_
+![](https://lucid.app/lucidchart/cc842fb2-c277-44d3-b58f-80ec90aa9ed9/edit?viewport_loc=-9%2C55%2C2219%2C1117%2C0_0&invitationId=inv_1fe604c0-7f12-4072-979f-5e11192d70a5)
 
 _[Explication textuelle du schéma]_
 
