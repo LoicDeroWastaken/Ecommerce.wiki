@@ -2,8 +2,7 @@
 
 ![Blank diagram](https://user-images.githubusercontent.com/73597301/225328689-8241637e-335e-4edd-93c7-9ff844d67c59.png)
 
-
-_[Explication textuelle du schéma]_
+Les utilisateurs interragissent avec le site d'E-commerce via leurs appareils. Le Frontend est la partie visible du site et tourne sur un serveur situé dans le Backend. Le serveur web gère les requêtes Http et renvoie les pages HTML. L'API fournit des Endpoints qui permettent aux clients de récupérer des données ou d'effectuer des actions. La base de données stocke les données du site telle que les informations produits, les utilisateurs, les commandes, etc. 
 
 _[ Toute information technique utile au projet.]_
 
