@@ -8,9 +8,16 @@ Les utilisateurs interragissent avec le site d'E-commerce via leurs appareils. L
 
 **[Technologie choisie]**
 
-1. Justification du choix 
+Node JS, Express
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+1. Justification du choix
+
+
+
+
+
+
+[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres. Le choix effectué ne doit pas être trivial.  
 
 Exemples de ce qu'il ne faut pas faire : 
 "Nous avons choisi Django" 
