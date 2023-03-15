@@ -4,15 +4,6 @@
 
 Les utilisateurs interragissent avec le site d'E-commerce via leurs appareils. Le Frontend est la partie visible du site et tourne sur un serveur situé dans le Backend. Le serveur web gère les requêtes Http et renvoie les pages HTML. L'API fournit des Endpoints qui permettent aux clients de récupérer des données ou d'effectuer des actions. La base de données stocke les données du site telle que les informations produits, les utilisateurs, les commandes, etc. 
 
-_[ Toute information technique utile au projet.]_
-
-[ Pour rappel :
-
-- Le wiki contient un schéma de l'architecture du projet, représentant les différents éléments qui interagissent.  Le schéma est clair et légendé. 
-- Le schéma d'architecture est accompagné d'un texte explicatif indiquant comment les éléments interagissent. 
-- Sur base du schéma, le texte explique comment les demandes des clients sont traitées, depuis l'action de l'utilisateur jusqu'à l'effet de cette action sur la page web, en passant par les différents éléments du backend.  
-]
-
 # Backend
 
 **[Technologie choisie]**
