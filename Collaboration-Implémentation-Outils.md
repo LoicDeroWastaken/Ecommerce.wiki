@@ -16,9 +16,13 @@ _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients 
 
 Nous utilisons Trello comme gestionnaire de tâches. 
 
+https://trello.com/b/uKAtNBII/projet-dev-iii-modèle-kanban
+
 ## Gestionnaire de temps
 
 Nous utilisons Clockify
+
+https://app.clockify.me/projects/640501b4b3fc173d9baa37c7/edit
 
 ## Outils de communication et de partage
 
