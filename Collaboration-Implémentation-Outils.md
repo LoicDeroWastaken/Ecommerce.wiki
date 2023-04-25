@@ -4,7 +4,7 @@ _[Présentation de la manière dont votre groupe s'organise : réunions, communi
 
 # Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+L'ambiance dans le groupe est bonne. Nous nous entendons bien et savons nous dire les choses en cas de désaccord. Pas de soucis à ce niveau la.
 
 # Outils utilisés
 
@@ -14,15 +14,19 @@ _[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients 
 
 ## Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+Nous utilisons Trello comme gestionnaire de tâches. 
 
 ## Gestionnaire de temps
 
+Nous utilisons Clockify
+
 ## Outils de communication et de partage
+
+Nous utilisons Discord et Messenger pour communiquer et faire des réunions.
 
 ## Outils de développement
 
-_[IDE, extensions, test, etc...]_
+Visual Studio Code
 
 ## Autres outils
 
