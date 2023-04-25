@@ -35,7 +35,7 @@ Cette vidéo doit contenir :
 
 _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]_
 
-## US perso étudiant 2 [nom étud. 2]
+## US perso étudiant 2 [Dylan Feron]
 
 ### 1. Analyse de la US individuelle
 
