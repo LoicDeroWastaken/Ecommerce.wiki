@@ -39,7 +39,7 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
+* [lien vers la description de la US](https://trello.com/c/O4ldNpgK)
 * [lien vers le document excel de checklist sur Teams](https://url_to_fill)
 
 ### 2. Présentation de la US individuelle
