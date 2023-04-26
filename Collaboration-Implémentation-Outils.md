@@ -10,8 +10,8 @@ L'ambiance dans le groupe est bonne. Nous nous entendons bien et savons nous dir
 
 ## Git 
 
-_[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ... A valider lors du cours de gestion de projet.]_
-
+Utilisation de Git. Nous comptons à chaque fois qu'une nouvelle fonctionnalité est implémentée. Nous avons une branche front, back et DB.
+ 
 ## Gestionnaire de tâches
 
 Nous utilisons Trello comme gestionnaire de tâches. 
@@ -31,6 +31,7 @@ Nous utilisons Discord et Messenger pour communiquer et faire des réunions.
 ## Outils de développement
 
 Visual Studio Code
+MongoDB
 
 ## Autres outils
 
