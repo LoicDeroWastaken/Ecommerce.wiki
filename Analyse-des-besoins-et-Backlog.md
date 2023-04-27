@@ -52,7 +52,7 @@ Etant donné que le client est le père de Clément et qu'il n'a pas encore exer
 Comme le client est lui même développeur, il souhaite que les technologies utilisées soient car ce sont ces languages qu'il utilise le plus :
     - Frondend : Angular 
     - Backend : Node JS
-    - DB : SQL
+    - DB : MongoDB
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
 
