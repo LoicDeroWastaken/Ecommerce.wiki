@@ -1,6 +1,6 @@
 # Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Nous définissons les tâches que chacun aura à réaliser durant la semaine, et ce chaque semaine. Nous faisons des appels au moins une fois par semaine pour discuter de l'avancement de chacun et du projet en général. Les infos et questions sont envoyées sur un groupe discord qui sert également aux réunions. Nous nous servons également de messenger pour les communications plus urgentes. 
 
 # Ambiance dans le groupe
 
@@ -34,8 +34,6 @@ Visual Studio Code
 MongoDB
 
 ## Autres outils
-
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
 
 
 # Qualité du code
