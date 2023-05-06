@@ -31,6 +31,7 @@ Nous utilisons Discord et Messenger pour communiquer et faire des réunions.
 ## Outils de développement
 
 Visual Studio Code
+
 MongoDB
 
 ## Autres outils
