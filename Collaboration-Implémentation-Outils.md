@@ -23,6 +23,7 @@ https://trello.com/b/uKAtNBII/projet-dev-iii-modèle-kanban
 
 Nous utilisons Clockify
 Chacun ajoute individuellement ses périodes de travail au projet. 
+Les temps de sont pas encore bien référencés mais nous élagueront tout ça par la suite.
 
 https://app.clockify.me/projects/640501b4b3fc173d9baa37c7/edit
 
