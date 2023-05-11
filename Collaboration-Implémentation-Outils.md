@@ -42,4 +42,10 @@ MongoDB
 
 # Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+Une bonne qualité de code permet d'améliorer la maintenabilité, la lisibilité et la compréhension du code par les autres développeurs. Pour cela, plusieurs pratiques sont mises en place pour garantir une qualité de code optimale.
+
+Tout d'abord, il est important de respecter les conventions de codage. Ces conventions sont des règles qui permettent d'écrire du code lisible, cohérent et facilement compréhensible. Elles concernent la nomenclature des variables, la syntaxe, les indentations, la longueur des lignes, etc.
+
+Ensuite, les outils de "linting" sont utilisés pour détecter les erreurs de syntaxe, de style ou de formatage. Ces outils permettent de rendre le code plus cohérent et de prévenir les erreurs avant qu'elles ne se produisent.
+
+Enfin, des tests sont également utilisés pour vérifier le bon fonctionnement du code. Ces tests peuvent être automatisés et exécutés régulièrement pour s'assurer que le code est toujours fonctionnel. Les tests peuvent être unitaires, d'intégration ou de système. Ils permettent également de détecter les erreurs et les problèmes avant qu'ils ne soient introduits dans le code.
