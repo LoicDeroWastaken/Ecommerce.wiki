@@ -20,14 +20,36 @@ Swagger est un ensemble d'outils qui facilite la conception et la documentation 
 La ressource shoes représente les chaussures disponibles sur le site web WeThePast.
 Elle permet aux utilisateurs de d'accéder à différents détails des chaussures et des les trier selon des paramètres précis.
 
-### user
+GET seed
 
-La ressource user représente les utilisateurs du site web. 
+GET search/{searchTerm}
+
+GET tags
+
+GET tag/{tagName}
+
+GET {shoesId}
+
+### users
+
+La ressource users représente les utilisateurs du site web. 
 On peut créer un nouvel utilisateur, obtenir des informations sur un utilisateur donné ou mettre à jour ces informations tel que son mail ou son mot de passe.
 
-### order
+GET seed
 
-La ressource order représente les commandes effectuées par les utilisateurs sur le site web.
+POST login
+
+POST register
+
+### orders
+
+POST create
+
+GET newOrderForCurrentUser
+
+POST pay
+
+La ressource orders représente les commandes effectuées par les utilisateurs sur le site web.
 Elle permet de créer un nouvelle commande, de mettre à jour les informations de commandes déjà passées et de suivre l'avancement des commandes en cours.
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
