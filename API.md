@@ -43,14 +43,14 @@ POST register
 
 ### orders
 
+La ressource orders représente les commandes effectuées par les utilisateurs sur le site web.
+Elle permet de créer un nouvelle commande, de mettre à jour les informations de commandes déjà passées et de suivre l'avancement des commandes en cours.
+
 POST create
 
 GET newOrderForCurrentUser
 
 POST pay
-
-La ressource orders représente les commandes effectuées par les utilisateurs sur le site web.
-Elle permet de créer un nouvelle commande, de mettre à jour les informations de commandes déjà passées et de suivre l'avancement des commandes en cours.
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
 
