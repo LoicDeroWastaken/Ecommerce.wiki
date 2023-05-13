@@ -2,7 +2,33 @@
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-Principes de nommage
+## Principes de nommage
+
+Nous utilisons des noms qui représentent les ressources manipulées ainsi que des URL significatives qui représentent l'organisation logique de nos ressources.
+
+Les codes http appropriés sont utilisés pour indiquer le résultat d'une information, par exemple 200 Ok si une opération est réussie.
+
+## Technologie utilisée
+
+Nous utilisons swagger-autogen pour la génération de la documentation et swagger-ui pour afficher l'API dans le browser. 
+Swagger est un ensemble d'outils qui facilite la conception et la documentation d'API.
+
+## Ressources exposées
+
+### shoes
+
+La ressource shoes représente les chaussures disponibles sur le site web WeThePast.
+Elle permet aux utilisateurs de d'accéder à différents détails des chaussures et des les trier selon des paramètres précis.
+
+### user
+
+La ressource user représente les utilisateurs du site web. 
+On peut créer un nouvel utilisateur, obtenir des informations sur un utilisateur donné ou mettre à jour ces informations tel que son mail ou son mot de passe.
+
+### order
+
+La ressource order représente les commandes effectuées par les utilisateurs sur le site web.
+Elle permet de créer un nouvelle commande, de mettre à jour les informations de commandes déjà passées et de suivre l'avancement des commandes en cours.
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2023/wiki/Documentation-de-l'API)
 
