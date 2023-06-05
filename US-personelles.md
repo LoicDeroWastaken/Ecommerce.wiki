@@ -48,18 +48,19 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 3. Bilan
 
-## US perso étudiant 3 [nom étud. 3]
+## US perso étudiant 3 [Loïc Dero]
 
 ### 1. Analyse de la US individuelle
 
-* [lien vers la description de la US](https://url_to_fill)
-* [lien vers le document excel de checklist sur Teams](https://url_to_fill)
+* [lien vers la description de la US](https://trello.com/c/jTHhjLAm/3-ajouter-au-panier-dero-lo%C3%AFc)
+* [lien vers le document excel de checklist sur Teams](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 ### 2. Présentation de la US individuelle
 
-* [lien vers la vidéo de présentation sur Teams](https://url_to_fill)
+* [lien vers la vidéo de présentation sur Teams](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 ### 3. Bilan
+
 
 ## US perso étudiant 4 [nom étud. 4]
 
@@ -74,4 +75,4 @@ _[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés
 
 ### 3. Bilan
 
-
+Cette user story m'a permis de mieux approcher les services angular, les components et surtout de réaliser une tache de A à Z
