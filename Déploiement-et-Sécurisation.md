@@ -1,11 +1,13 @@
 # Déploiement
 ## Choix du serveur d'hébergement
-
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Nous avons hésité entre deux choix possible, l'hébergement Heroku et l'hébergement render, les deux sont basé sur une branche, sont gratuit et sont proposé avec un web service directement accessible.  
+Nous avons configurer les deux solutions, et regarder la quelle était la plus rapide et nous avons garder heroku avec le lien [WeThePast](https://wethepast.herokuapp.com) le serveur est programé en httpS et est donc sécurisé.
 
 ## Technique de déploiement
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
+Nous avons configurer les deux solutions pour que le déploiement soit automatisé lorsque nous faisons un commit sur une branhce spécifique. 
+Ce qui veut dire que nous n'avons plus rien à faire mise à part regarder les logs en cas de problème.
+Il est donc mis à jour dès que nous commitons, ce qui est fais assez souvent en phase de développement et plus rarement en phase finale.
 
 # Sécurisation 
 ## Analyse de la sécurité
