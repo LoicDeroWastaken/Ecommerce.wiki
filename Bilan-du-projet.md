@@ -46,7 +46,7 @@ Nous avons fait des commits régulièrement afin d’avoir des sauvegardes fonct
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
-[Delime Thibault] : Le temps mis dans le tableau ci-dessus est approximatif. Comme dis dans ma conclusion personnel (dans le formulaire) je n'ai pas tenu mon Clockify à jour jusqu'à la fin du projet.
+[Delime Thibault] : Le temps mis dans le tableau ci-dessus est approximatif. En effet, comme dis dans ma conclusion personnel (dans le formulaire) je n'ai pas tenu mon Clockify à jour jusqu'à la fin du projet.
 
 # Bilan global de la réalisation
 
