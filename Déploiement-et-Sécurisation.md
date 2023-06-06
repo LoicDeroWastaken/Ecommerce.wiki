@@ -1,11 +1,12 @@
 # Déploiement
 ## Choix du serveur d'hébergement
-Nous avons hésité entre deux choix possible, l'hébergement Heroku et l'hébergement render, les deux sont basé sur une branche, sont gratuit et sont proposé avec un web service directement accessible.  
-Nous avons configurer les deux solutions, et regarder la quelle était la plus rapide et nous avons garder heroku avec le lien [WeThePast](https://wethepast.herokuapp.com) le serveur est programé en httpS et est donc sécurisé.
+Nous avons hésité entre deux choix possible, l'hébergement Heroku et l'hébergement render, les deux sont basé sur une branche de notre repository, sont gratuit et sont proposé avec un web service directement accessible.  
+Nous avons configurer les deux solutions et après plusieurs essaies, nous avons décidé de garder render car, nous avons rencontrez plusieurs problèmes de configuration de port chez Heroku.
+Voici notre site hébergé [WeThePast](https://wethepast.onrender.com) sur [Render](https://render.com/)
 
 ## Technique de déploiement
 
-Nous avons configurer les deux solutions pour que le déploiement soit automatisé lorsque nous faisons un commit sur une branhce spécifique. 
+Nous avons configurer les deux solutions pour que le déploiement soit automatisé lorsque nous faisons un commit sur une branche spécifique. 
 Ce qui veut dire que nous n'avons plus rien à faire mise à part regarder les logs en cas de problème.
 Il est donc mis à jour dès que nous commitons, ce qui est fais assez souvent en phase de développement et plus rarement en phase finale.
 
