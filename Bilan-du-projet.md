@@ -1,6 +1,5 @@
 # Bilan de la web app réalisée
 
-LOLO SUCE DES BITES  
 
 _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
 
