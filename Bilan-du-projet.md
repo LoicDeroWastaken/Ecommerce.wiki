@@ -21,7 +21,8 @@ La réalisation du backend s’est déroulé sans trop de problème réellement 
 
 ## Etudiant 2
 
-## Etudiant 3
+## Etudiant 3 [Feron Dylan]
+J'ai rencontré pas mal de problèmes avec npm et ai mis du temps à fixer tout ça. La bonne entraide du groupe a permis au projet de bien avancer. Au début du quadri, les frameworks et technologies étaient assez floues pour moi mais j'ai beaucoup appris et y voit beaucoup plus clair. J'ai apprécié travailler sur ce projet. 
 
 ## Etudiant 4
 
