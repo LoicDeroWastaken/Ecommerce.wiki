@@ -14,6 +14,9 @@ Il est donc mis à jour dès que nous commitons, ce qui est fais assez souvent e
 
 ### Biens à protéger
 
+Tous nos bien à protéger se trouve dans la base de donnée en ligne, nous utilisons Mongo Atlas comme DB en ligne et nous avons un .env qui possède le mot de passe et le liens de la DB, ce qui n'est pas une bonne pratique, nous l'avons supprimer mais une version est toujours disponible dans les archives git, nous sommes conscient qu'il s'agit d'une grosse erreur et que nous avons laissé une faille de sécurité, malheureusement nous l'avons pris en compte que trop tard.
+Le serveur quant à lui est protégé en HTTPS donc avec un protocole de sécurité, il s'agit d'un hébergeur gratuit (dans le cadre d'un projet d'étude)donc pas le plus sécurisé qui existe mais nous sommes conscient aussi qu'il existe plus sécurisé
+
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
 - Le code, 
 - la DB
