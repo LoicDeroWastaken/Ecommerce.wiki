@@ -34,7 +34,6 @@ Nous avons fait des commits régulièrement afin d’avoir des sauvegardes fonct
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche |  Etudiant 1   | Etudiant 2 | Étudiant 3 | 
 |               | [D. Thibault] | [D. Loïc]  | [F. Dylan] |
 |---------------|---------------|------------|------------|
 | Apprentissage |     30h       |    35 h    |            |
