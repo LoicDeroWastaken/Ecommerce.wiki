@@ -34,15 +34,15 @@ Nous avons fait des commits régulièrement afin d’avoir des sauvegardes fonct
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Étudiant 3 | 
-|               |[D.Thibault]|  [D.Loïc]  | [F.Dylan]  |
-|---------------|------------|------------|------------|
-| Apprentissage |     30h    |    35 h    |            |
-| Rédaction US  |     5h     |    10 h    |            |
-| Implem US     |     40h    |    20 h    |            |
-| Tâche techn.  |     20h    |    30 h    |            |
-| Wiki          |     6h     |    5h      |            |
-| **Total**     |   **101h** |  **130h**  |            |
+| Type de tâche |  Etudiant 1   | Etudiant 2 | Étudiant 3 | 
+|               | [D. Thibault] | [D. Loïc]  | [F. Dylan] |
+|---------------|---------------|------------|------------|
+| Apprentissage |     30h       |    35 h    |            |
+| Rédaction US  |     5h        |    10 h    |            |
+| Implem US     |     40h       |    20 h    |            |
+| Tâche techn.  |     20h       |    30 h    |            |
+| Wiki          |     6h        |    5h      |            |
+| **Total**     |   **101h**    |  **130h**  |            |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
