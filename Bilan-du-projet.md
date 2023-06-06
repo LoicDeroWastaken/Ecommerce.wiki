@@ -59,6 +59,7 @@ _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il
 
 [Delime Thibault] : Le temps mis dans le tableau ci-dessus est approximatif. En effet, comme dis dans ma conclusion personnel (dans le formulaire) je n'ai pas tenu mon Clockify à jour jusqu'à la fin du projet.
 
+[Feron Dylan] : Mon temps de travail est estimé. Je n'ai pas tenu à jour le clockify.
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
