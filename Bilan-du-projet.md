@@ -31,6 +31,9 @@ Le groupe a bien collaboré au niveau de la communication et de la répartition 
 
 ## Bilan de l'organisation du groupe
 
+Nous ne dirions pas que l’organisation était notre point fort mais cela ne nous a pas non plus empêché de boucler le projet à temps. Il n’est pas toujours facile de s’organiser avec le peu de temps qu’on a entre chaque cours, étant donné la charge de travail demandée dans les autres cours aussi. 
+Cependant, le projet avançait pas à pas et non sans ligne directive, donc au final cela n’a pas posé de gros problème. 
+
 ## Bilan de l'utilisation de Git
 L’utilisation du git était globalement bonne. Nous utilisions des branches pour les différentes fonctionnalité et nous mergions dans Main lorsque celle-ci était fonctionnel et sans bug.
 Nous avons fait des commits régulièrement afin d’avoir des sauvegardes fonctionnel qui nous permettaient de pouvoir revenir à une base saine en cas de gros soucis/bug.
