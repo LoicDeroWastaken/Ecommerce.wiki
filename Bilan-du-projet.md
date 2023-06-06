@@ -48,12 +48,12 @@ Le gestionnaire de tâches n’a pas été super bien géré. Nous nous en somme
 
 |               | [D. Thibault] | [D. Loïc]  | [F. Dylan] |
 |---------------|---------------|------------|------------|
-| Apprentissage |     30h       |    35 h    |            |
-| Rédaction US  |     5h        |    10 h    |            |
-| Implem US     |     40h       |    20 h    |            |
-| Tâche techn.  |     20h       |    30 h    |            |
-| Wiki          |     6h        |    5h      |            |
-| **Total**     |   **101h**    |  **130h**  |            |
+| Apprentissage |     30h       |    35 h    |    25h     |
+| Rédaction US  |     5h        |    10 h    |    5h      |
+| Implem US     |     40h       |    20 h    |    15h     |
+| Tâche techn.  |     20h       |    30 h    |    10h     |
+| Wiki          |     6h        |    5h      |    5h      |
+| **Total**     |   **101h**    |  **130h**  |  **60h**   |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
