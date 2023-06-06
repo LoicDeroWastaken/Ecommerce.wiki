@@ -5,11 +5,11 @@ _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été corre
 
 # Points forts du projet
 
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
-
 ## Global 
+Nous n’avons pas réellement de points forts. Nous avons un projet globalement qualitatif. Nous avons une belle page d’accueil, la possibilité de se créer un compte, se connecter, ajouter au panier, avoir un récapitulatif. Tout ça est fonctionnel.
+Nous avons également eu une bonne communication, grâce à discord et aux réunions régulière. Nous nous parlions également souvent dans notre groupe Messanger pour planifier et organiser les différentes tâches que nous devions réaliser.
 
-## Etudiant 1
+## Etudiant 1 [Delime Thibault]
 
 ## Etudiant 2
 
@@ -23,6 +23,8 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 ## Bilan de l'organisation du groupe
 
 ## Bilan de l'utilisation de Git
+L’utilisation du git était globalement bonne. Nous utilisions des branches pour les différentes fonctionnalité et nous mergions dans Main lorsque celle-ci était fonctionnel et sans bug.
+Nous avons fait des commits régulièrement afin d’avoir des sauvegardes fonctionnel qui nous permettaient de pouvoir revenir à une base saine en cas de gros soucis/bug.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
@@ -30,19 +32,19 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | ...| 
-|---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
-| Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      3h    | 30 h       |    |
-| Wiki          |      10h   | 5h         |    |
-| ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
+| Type de tâche | Etudiant 1 | Etudiant 2 | Étudiant 3 | 
+|               |[D.Thibault]|  [D.Loïc]  | [F.Dylan]  |
+|---------------|------------|------------|------------|
+| Apprentissage |     30h    |    35 h    |            |
+| Rédaction US  |     5h     |    10 h    |            |
+| Implem US     |     40h    |    20 h    |            |
+| Tâche techn.  |     20h    |    30 h    |            |
+| Wiki          |     6h     |    5h      |            |
+| **Total**     |   **101h** |  **130h**  |            |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
-_[Et pour information : combien de US et de TT avez-vous implémentées ? Combien de commits avez-vous effectués ?]_
+[Delime Thibault] : Le temps mis dans le tableau ci-dessus est approximatif. Comme dis dans ma conclusion personnel (dans le formulaire) je n'ai pas tenu mon Clockify à jour jusqu'à la fin du projet.
 
 # Bilan global de la réalisation
 
