@@ -1,7 +1,13 @@
 # Bilan de la web app réalisée
 
+Nous ne sommes pas totalement arrivés au bout du projet, il manque quelques fonctionnalités qui aurait été utiles pour le client et les utilisateurs tels que :
+- le payement PayPal ; impossible de se connecter à Paypal
+- la fiche récapitulative après une commande ainsi qu’un email de confirmation
+- une page “about” et une page de contacts
 
-_[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous? Que faudrait-il ajouter ? ]_
+Pour le reste, le site site web est fonctionnel et navigable. L’ensemble du groupe est satisfait du rendu final tant visuel que fonctionnel. 
+Nous pourrions également améliorer le CSS pour un meilleur design mais celui la est déjà pas mal et assez épuré.
+
 
 # Points forts du projet
 
