@@ -7,9 +7,11 @@ _[Etes-vous arrivés au bout du projet?  Chacune des phases a-t-elle été corre
 
 ## Global 
 Nous n’avons pas réellement de points forts. Nous avons un projet globalement qualitatif. Nous avons une belle page d’accueil, la possibilité de se créer un compte, se connecter, ajouter au panier, avoir un récapitulatif. Tout ça est fonctionnel.
-Nous avons également eu une bonne communication, grâce à discord et aux réunions régulière. Nous nous parlions également souvent dans notre groupe Messanger pour planifier et organiser les différentes tâches que nous devions réaliser.
+Nous avons également eu une bonne communication, grâce à Discord et aux réunions régulière. Nous nous parlions également souvent dans notre groupe Messanger pour planifier et organiser les différentes tâches que nous devions réaliser.
 
 ## Etudiant 1 [Delime Thibault]
+Le fait de demander régulièrement comment se déroulait l’avancée de la partie de chacun a permis une bonne communication et donc une clarification sur ce qu’on devait faire ainsi que la répartition des tâches.
+La réalisation du backend s’est déroulé sans trop de problème réellement majeur. Il y en a eu mais c’était plutôt des erreurs de débutant à cause du manque d’expérience.
 
 ## Etudiant 2
 
