@@ -44,6 +44,7 @@ J'ai réalisé 5 tests pour mon US personnel (la checkout page).
 5. Vérifie si un toastr est affiché en cas d'échec de la création de la commande. Il simule le cas où la méthode create de OrderService renvoie une erreur. Vérifie également si le message d'erreur du toastr est correct.
 
 _[Lien vers le code de test produit par l'étudiant]_
+frontend/src/app/components/pages/checkout-page/checkout-page.component.spec.ts
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
 
