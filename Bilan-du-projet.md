@@ -40,6 +40,8 @@ Nous avons fait des commits régulièrement afin d’avoir des sauvegardes fonct
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
+Le gestionnaire de tâches n’a pas été super bien géré. Nous nous en sommes bien occupé au moment de définir les user stories mais il n’a pas vraiment été complété et mis à jour à chaque avancée ou tâche terminée. C’est un point à améliorer pour le futur. 
+
 # Temps consacré au projet 
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
