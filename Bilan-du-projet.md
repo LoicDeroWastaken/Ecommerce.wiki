@@ -51,16 +51,13 @@ _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
-
-_[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]_
+Nous avons fait dans l’ordre du déroulement d’une consultation du site. En effet, nous avons commencé par la page d’accueil, ensuite la page d’une chaussure, et puis l’ajout au panier, création/login d’un compte, page récapitulative, page de paiement. Ce qui nous a permis d’avoir toujours une avancée cohérente dans le projet.
 
 ## Historique de conception
-
-_[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]_
+Nous n’avons pas réellement fait de gros changement. Nous avons eu quelques soucis par rapport aux version des packages que nous utilisons. Nous avons donc dû modifier des versions afin que les packages puissent fonctionner ensemble sans conflits.
 
 ## Bugs résiduels / dette technique
-
-_[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
+Il nous reste une fonctionnalité qui ne fonctionne toujours pas, c’est le payement avec PayPal. Lorsque l’on clique sur le bouton, nous sommes dirigé vers PayPal mais la connexion à son compte PayPal ne se fait pas et nous ramène sur la Login Page à l’infini.
 
 
 # Bilans individuels
