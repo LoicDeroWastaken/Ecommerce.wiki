@@ -27,7 +27,8 @@ La réalisation du backend s’est déroulé sans trop de problème réellement 
 
 # Bilan de la Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+Le groupe a bien collaboré au niveau de la communication et de la répartition des tâches de chacun. Nous faisions des réunions régulièrement pour échanger et fixer certaines choses. La gestion des outils comme Trello et Clockify n’a pas été super bien gérée, nous oublions souvent de compter nos heures de travail et de bien écrire les tâches à faire dans le Trello. 
+
 ## Bilan de l'organisation du groupe
 
 ## Bilan de l'utilisation de Git
