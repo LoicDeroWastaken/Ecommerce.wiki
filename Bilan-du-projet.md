@@ -19,7 +19,8 @@ Nous avons également eu une bonne communication, grâce à Discord et aux réun
 Le fait de demander régulièrement comment se déroulait l’avancée de la partie de chacun a permis une bonne communication et donc une clarification sur ce qu’on devait faire ainsi que la répartition des tâches.
 La réalisation du backend s’est déroulé sans trop de problème réellement majeur. Il y en a eu mais c’était plutôt des erreurs de débutant à cause du manque d’expérience.
 
-## Etudiant 2
+## Etudiant 2 [Dero Loïc]
+J'ai adorer travailler sur le frontend de projet, l'avancé se voit en live et c'est très motivant, j'ai également adoré progresser en suivant des tutos angular et je trouve ce framework particulièrement intéressant. Pour la partie 
 
 ## Etudiant 3 [Feron Dylan]
 J'ai rencontré pas mal de problèmes avec npm et ai mis du temps à fixer tout ça. La bonne entraide du groupe a permis au projet de bien avancer. Au début du quadri, les frameworks et technologies étaient assez floues pour moi mais j'ai beaucoup appris et y voit beaucoup plus clair. J'ai apprécié travailler sur ce projet. 
@@ -47,21 +48,23 @@ Le gestionnaire de tâches n’a pas été super bien géré. Nous nous en somme
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-|               | [D. Thibault] | [D. Loïc]  | [F. Dylan] |
+|               | D. Thibault | D. Loïc  | F. Dylan |
 |---------------|---------------|------------|------------|
-| Apprentissage |     30h       |    35 h    |    30h     |
+| Apprentissage |     30h       |    45 h    |    30h     |
 | Rédaction US  |     5h        |    10 h    |    5h      |
-| Implem US     |     40h       |    20 h    |    15h     |
+| Implem US     |     40h       |    60 h    |    15h     |
 | Tâche techn.  |     20h       |    30 h    |    15h     |
 | Wiki          |     6h        |    5h      |    5h      |
-| **Total**     |   **101h**    |  **130h**  |  **70h**   |
+| **Total**     |   **101h**    |  **150h**  |  **70h**   |
 
 _[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]_
 
 [Delime Thibault] : Le temps mis dans le tableau ci-dessus est approximatif. En effet, comme dis dans ma conclusion personnel (dans le formulaire) je n'ai pas tenu mon Clockify à jour jusqu'à la fin du projet.
 
-[Feron Dylan] : Mon temps de travail est estimé. Je n'ai pas tenu à jour le clockify.
+[Feron Dylan] : Mon temps de travail est estimé. Je n'ai pas tenu à jour le Clockify.
 # Bilan global de la réalisation
+
+[Dero Loïc] : Mon temps Clockify à été rempli à chaque fois que je travaillais, il manque quelles jours par simple oubli mais le temps complété dans le tableau me semble cohérent quant au travail apporté.
 
 ## Historique des fonctionnalités
 Nous avons fait dans l’ordre du déroulement d’une consultation du site. En effet, nous avons commencé par la page d’accueil, ensuite la page d’une chaussure, et puis l’ajout au panier, création/login d’un compte, page récapitulative, page de paiement. Ce qui nous a permis d’avoir toujours une avancée cohérente dans le projet.
