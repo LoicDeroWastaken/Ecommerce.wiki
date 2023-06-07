@@ -31,6 +31,6 @@ Le client est le père de Clément, Olivier Berlanger. Il a besoin d'un site pou
 * [Gestionnaire de temps](https://app.clockify.me/projects/640501b4b3fc173d9baa37c7/edit)
 * [Fichier de suivi](https://ephec.sharepoint.com/:x:/s/DEVIII-ProjetWeb2023-Etudiants-G08/EdYYfp3fArxDjX81Y3WXP5MBywbvDxLGQ8Y6zUEPNUvFGg?e=uKEizd)
 * [Documentation de l'API (COMING SOON)](https://url_to_fill)
-* [Vidéo de présentation du projet final (COMING SOON)](https://url_to_fill)
+* [[Vidéo de présentation](https://www.youtube.com/watch?v=V5rtbMZncng)](https://url_to_fill)
 * ...
 
